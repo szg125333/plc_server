@@ -1,0 +1,32 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 1502,
+    "max_connections": 16,
+    "timeout_ms": 30000
+  },
+  "device": {
+    "unit_id": 1,
+    "name": "PLC-Simulator-01"
+  },
+  "registers": {
+    "coils": { "count": 1000 },
+    "discrete_inputs": { "count": 500 },
+    "holding_registers": { "count": 2000 },
+    "input_registers": { "count": 1000 }
+  },
+  "simulation": {
+    "enabled": true,
+    "tick_ms": 5,
+    "start_angle_deg": 0,
+    "frames_per_rotation": 720,
+    "trigger_step_deg": 0,
+    "default_speed_deg_s": 18,
+    "homing_ms": 300
+  },
+  "logging": {
+    "level": "info",
+    "file": "plc_server.log",
+    "console": true
+  }
+}
